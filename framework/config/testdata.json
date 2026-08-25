@@ -1,0 +1,14 @@
+{
+  "loginSuccessMessage": "",
+  "loginCredentials": {
+    "user": "",
+    "password": ""
+  },
+  "basicAuthCredentials": {
+    "username": "",
+    "password": ""
+  },
+  "successfulBasicAuthMessage": "",
+  "fileForUpload": "./upload/avatar.jpg",
+  "downloadFileName": ""
+}
